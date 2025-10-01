@@ -1,0 +1,155 @@
+.body{
+    margin-top: 20px;
+     background-color: rgb(209, 191, 225);
+ }
+ .nav{
+     display: flex;
+     align-items: center;
+     background-color: black;
+     color: aliceblue;
+    
+     margin: 0 auto;
+ }
+ .nav-start{
+     margin-left: 20px;
+ }
+ 
+ .btn-2{
+     width: 300px;
+     margin-left: 300px;
+     text-align: end;
+     font-size: larger;
+ }
+ .nav-list{
+     display: flex;
+    
+      margin-left: 260px;
+ }
+ .list{
+     margin: 20px;
+     
+ }
+ 
+ .section-center{
+     display: flex;
+     margin-bottom: 10px;
+ }
+ 
+ .section{
+     background-color: rgb(130, 72, 232);
+     
+ }
+ .section-nav{
+     text-align: center;
+     color:white;
+ }
+ .Card{
+     background-color:white ;
+     border: 1px solid rgb(80, 80, 109);
+     width: 280px;
+     padding: 10px;
+     margin: 4px;
+     
+ }
+ 
+ .img-1{
+     width: 250px;
+     border-radius: 2px;
+ }
+ 
+ .img-2{
+     width: 100px;
+     border-radius: 2px;
+ }
+ .c1{
+     display: flex;
+ }
+ .c1-1{
+     margin-left: 20px;
+ }
+ 
+ .c2{
+     display: flex;
+ }
+ .c3{
+     margin-left: 20px;
+ }
+ 
+ 
+ .hw{
+     padding: 5px;
+    
+     border-radius: 20px;
+     margin-top: 10px;
+ }
+ .nav4{
+ 
+     
+     text-align: center;
+     background-color: rgb(104, 105, 172);  
+     border-radius: 10px; 
+  
+ }
+ .nav1{
+      color:white;
+ 
+ }
+ .nav2{
+     color: white;
+ }
+ 
+ .rle0{
+     display: flex;
+      
+     padding: 50px;
+     text-align: justify;
+     line-height: 22px;
+ }
+ 
+ .rle{
+     border-radius: 20px;
+     border: 1px solid #000;
+      
+  }
+ 
+ 
+ .rle2{
+    
+      margin-left: 20px ;
+ }
+ 
+ .rle3{
+   
+     margin-left: 20px;
+    
+     
+ }
+ .h3-1{
+     margin: 20px;
+     color: rgb(53, 59, 105);
+ }
+ .p1{
+     margin: 20px;
+     color: rgb(46, 56, 9);
+ }
+ .btn{
+     margin: 20px;
+     color: rgb(235, 228, 228);
+     background-color: rgb(114, 80, 183);
+     transition: 0.5s ;
+    
+     text-align: center;
+ }
+ 
+ button:hover{
+     color:black;
+     background-color: white;
+ 
+ }
+ .center{
+     height: 10px;
+     background-color: brown;
+     margin-top: 20px;
+ }
+ 
+ 
